@@ -12,8 +12,10 @@ Perform the domain model and the prioritization and definition of requirements w
 
 ## Santiago Manco Maya
 ### What work did you complete last week?
+Together with my team, we created the Product Vision Board, and refined it thanks to a better perspective of the problem. We managed to raise 20 "requirements", which generated a better idea of the solution.
 
 ### Are you facing any problem or issues?
+This week I had the problem of not fully understanding the main aspects of the problem. This was solved thanks to the suggestions that were made in class.
 
 ### What have you planned for this week?
 Perform the domain model and the prioritization and definition of requirements with my team.
