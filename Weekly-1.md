@@ -20,7 +20,7 @@
 
 ## Juan José Gómez Vélez
 ### What work did you complete last week?
-Together with my project colleagues, I created the product vision board, complementing the product and needs sections. We focus the project on companies that sell food products.
+Together with my project colleagues, I created the product vision board, complementing the product and needs sections. We focused the project on companies that sell food products.
 
 ### Are you facing any problem or issues?
 Correctly define more specific requirements for the problem to be solved.
