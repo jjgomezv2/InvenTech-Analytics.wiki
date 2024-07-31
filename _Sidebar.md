@@ -2,6 +2,7 @@
 
 * [Product Vision](https://github.com/jjgomezv2/InvenTech-Analytics/wiki/Product-Vision)
 * [Domain Model](https://github.com/jjgomezv2/InvenTech-Analytics/wiki/Domain-Model)
+* [Requirements Prioritization](https://github.com/jjgomezv2/InvenTech-Analytics/wiki/Requirements-Prioritization)
 
 **Weeklys**
 
