@@ -23,9 +23,10 @@ Begin with the development of the first requirement assigned to me for the first
 
 ## Santiago Manco Maya
 ### What work did you complete last week?
-
+Last week, with my team, I was able to work on prioritizing the requirements, understanding what was urgent and essential about the solution that we had to propose, using the MoSCoW technique. Finally, I studied the various objects that needed to be put into the domain model, using the knowledge that was gained from defining and understanding the problem on the first week.
 
 ### Are you facing any problem or issues?
-
+I did not know how to define the attributes of the domain model objects very well, which was solved by talking to my team to clarify the ideas on this task.
 
 ### What have you planned for this week?
+I plan to work on defining the requirements with the given template and start developing the solution using Django.
