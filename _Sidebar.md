@@ -7,3 +7,4 @@
 **Weeklys**
 
 * [Weekly 1](https://github.com/jjgomezv2/InvenTech-Analytics/wiki/Weekly-1)
+* [Weekly 2](https://github.com/jjgomezv2/InvenTech-Analytics/wiki/Weekly-2)
