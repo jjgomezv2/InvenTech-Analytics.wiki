@@ -13,13 +13,14 @@ Finish the development of the sign up and start to develop the entry of products
 
 ## Juan Carlos Citelly Guzmán
 ### What work did you complete last week?
-Last week, I prioritized the improvement of requirements, adding more and perfecting the central idea of ​​the project, I made corrections with respect to the suggestions given, with my team we proposed the domain model generating entities with attributes and their relationships, the MoSCoW technique was also chosen to facilitate the order and importance of the requirements proposed, finally, we followed up on frameworks and tools that will be useful in the development of the project.
+
+The previous week, I worked finalizing the requirements template and modifying them depending on the teacher's suggestions, we assigned tasks depending on those requirements in the backlog and I started studying some Django functionalities.
 
 ### Are you facing any problem or issues?
-We had problems with some requirements which we were advised to rethink or explain in a better way, and also, the process of relating entities in team meetings was difficult to think.
+We had some problems dividing the requirements, well, these are very connected and more than one requirement had to be developed previously for continue another, we also had some problems when thinking about the data management of the database, well , we were planning to allow the creation of several accounts that modify elements of the database.
 
 ### What have you planned for this week?
-I plan to look at the recommendations regarding our requirements, complete my individual project tasks, and start building the database with Django.
+I plan to review the latest recommendations made by the professor, begin the development of login and sign up, and the management of product entry.
 
 ## Santiago Manco Maya
 ### What work did you complete last week?
