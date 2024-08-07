@@ -23,10 +23,10 @@ I plan to look at the recommendations regarding our requirements, complete my in
 
 ## Santiago Manco Maya
 ### What work did you complete last week?
-Last week, with my team, I was able to work on prioritizing the requirements, understanding what was urgent and essential about the solution that we had to propose, using the MoSCoW technique. Finally, I studied the various objects that needed to be put into the domain model, using the knowledge that was gained from defining and understanding the problem on the first week.
+Last week, I worked on the requirements template to have the requirements ready, taking into account the suggestions made through Teams. Additionally, I supported my team by correcting some requirement prioritizations.
 
 ### Are you facing any problem or issues?
-I did not know how to define the attributes of the domain model objects very well, which was solved by talking to my team to clarify the ideas on this task.
+I need to search how to use the data base of Django for sign in and log in funcionalities, and how to properly use some features of Bootstrap for designing details.
 
 ### What have you planned for this week?
-I plan to work on defining the requirements with the given template and start developing the solution using Django.
+I have planned to work this week on the sign in and log in for companies and employees, using Django and Bootstrap.
