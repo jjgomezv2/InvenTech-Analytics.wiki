@@ -4,7 +4,7 @@
 * [Domain Model](https://github.com/jjgomezv2/InvenTech-Analytics/wiki/Domain-Model)
 * [Requirements Prioritization](https://github.com/jjgomezv2/InvenTech-Analytics/wiki/Requirements-Prioritization)
 * [Requirements with Template](https://github.com/jjgomezv2/InvenTech-Analytics/wiki/Requirements-with-Template)
-* [High Level Model](https://github.com/jjgomezv2/InvenTech-Analytics/wiki/_new)
+* [High Level Model](https://github.com/jjgomezv2/InvenTech-Analytics/wiki/High-Level-Model)
 
 **Deliverables**
 * [Deliverable 1](https://github.com/jjgomezv2/InvenTech-Analytics/wiki/Deliverable-1)
