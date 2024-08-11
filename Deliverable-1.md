@@ -18,7 +18,7 @@ Inventech Analytics is not part of a larger system as such, it works almost comp
 
 It is related to other storage management systems because it also allows you to view the products and their details, consult a specific product, verify its stock, and the entry/exit of products. 
 
-**1.3.2. Product functions **
+**1.3.2. Product functions**
 
 * Shows the place of storage of every product on the warehouse. 
 
@@ -57,11 +57,11 @@ It is related to other storage management systems because it also allows you to 
 * Redirects the user to the web page of some shipping company to finish the dispatch. 
 
 
-**1.3.3. User characteristics **
+**1.3.3. User characteristics**
 
 The System is intended to be used by administrators and employees of the storage area of food companies. The System does not have a very complex usability, so its users would require minimum educational levels, such as reading and basic arithmetic notions, and a minimum skill with informatic systems; Thanks to the business knowledge required by users due to their position, they are expected to use the system in the best way. 
 
-** 1.3.4. Limitations **
+**1.3.4. Limitations**
 
 The system could be limited by legal regulations and/or internal policies of companies regarding food handling. In addition, you must have computing devices to use the system (computers). Additionally, depending on the type of user, there would exist user permissions limitations. Finally, external applications such as QR or payment pages could limit the functionality of the system because they could be down at any moment. 
 
