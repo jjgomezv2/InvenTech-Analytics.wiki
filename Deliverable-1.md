@@ -186,3 +186,5 @@ S. Macnaughton, M. Barthel y J. Parfitt, Food waste within food supply chains: q
 * DCR3: The system should use open-source software to avoid license costs. 
 
 ## 4. Video 
+
+[https://www.youtube.com/watch?v=AOJ2TR1MGD0](https://www.youtube.com/watch?v=AOJ2TR1MGD0)
