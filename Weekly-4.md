@@ -24,10 +24,10 @@ I plan to review the latest recommendations made by the professor, begin the dev
 
 ## Santiago Manco Maya
 ### What work did you complete last week?
-Last week, I worked on the requirements template to have the requirements ready, taking into account the suggestions made through Teams. Additionally, I supported my team by correcting some requirement prioritizations.
+Last week, I worked on the development of my assigned requirements: The non-stock notifications and the display of the quantity of units of a product. Additionally, I also worked on the high level design with my team.
 
 ### Are you facing any problem or issues?
-I need to search how to use the data base of Django for sign in and log in funcionalities, and how to properly use some features of Bootstrap for designing details.
+I'm not facing any problem right now, but I have to do some research about how to use AI correctly in Django.
 
 ### What have you planned for this week?
-I have planned to work this week on the sign in and log in for companies and employees, using Django and Bootstrap.
+I have planned to work on the elevator pitch for the proyect and the presentation of my requirements for the demo.
