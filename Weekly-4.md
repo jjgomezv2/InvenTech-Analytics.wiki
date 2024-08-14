@@ -3,13 +3,13 @@
 
 ## Juan José Gómez Vélez
 ### What work did you complete last week?
-We refined the requierements and their prioritization, based on the template and the proffesor's comments. Also, we updated the backlog with those requierements and assigned responsabilities. Development of Product and ProductUnits models.
+I developed my assigned requieremnts for this sprint: product's image display on home page and handling suggestions stored (with some refinements, if possible, to generate them with AI in future sprints). Also, as a team, we finished the deliverable and continued with the high level design.
 
 ### Are you facing any problem or issues?
-For the sign up function of the system, I need to investigate more about how can I store the user's inputs on the database or models. This knowledge is also useful for the other requierements.
+I tried to develop the handling suggestions requierement with AI generated suggestions, but I faced some issues because it wasn't generating them well and also it was slowing down the system performance.
 
 ### What have you planned for this week?
-Develop the bootstrap's cards to display the product's information (doing the requierement assigned of displaying the product's image). Finish the development of the food handling suggestions requierement.
+Perform the first sprint's demo of my requierements and the retrospective with my partners after that.
 
 ## Juan Carlos Citelly Guzmán
 ### What work did you complete last week?
