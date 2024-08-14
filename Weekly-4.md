@@ -13,14 +13,13 @@ Perform the first sprint's demo of my requierements and the retrospective with m
 
 ## Juan Carlos Citelly Guzmán
 ### What work did you complete last week?
-
-The previous week, I worked finalizing the requirements template and modifying them depending on the teacher's suggestions, we assigned tasks depending on those requirements in the backlog and I started studying some Django functionalities.
+The previous week, I completed my requirement, which was to show the location of each unit of the product in the interface, I also helped my colleagues with their requirements, and I learned about the use of HTML and bootstrap.
 
 ### Are you facing any problem or issues?
-We had some problems dividing the requirements, well, these are very connected and more than one requirement had to be developed previously for continue another, we also had some problems when thinking about the data management of the database, well , we were planning to allow the creation of several accounts that modify elements of the database.
+We had certain problems when handling objects in html, since it was necessary to iterate over objects in the rendering parameters.
 
 ### What have you planned for this week?
-I plan to review the latest recommendations made by the professor, begin the development of the ability to consult the product's locations. Also, helping my partners with their requierements after finishing the one assgined to me in this sprint.
+I plan to do the high-level model and study the requirements made for the elevator pitch exhibition.
 
 ## Santiago Manco Maya
 ### What work did you complete last week?
