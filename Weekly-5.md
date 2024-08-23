@@ -23,7 +23,7 @@ I plan to meet with my team to divide the requirements of this new sprint and st
 
 ## Santiago Manco Maya
 ### What work did you complete last week?
-Last week, I prepared the demo of my requirements and the Elevator Pitch for the first review of the project. Also, with my team, we made the first retrospective after the review, considering every comment given.
+Last week, I prepared the demo of my requirements and the Elevator Pitch for the first review of the project. Also, with my team, we made the first retrospective after the review, considering every comment given that day.
 
 ### Are you facing any problem or issues?
 Currently, I'm not facing any problem.
