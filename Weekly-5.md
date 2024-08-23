@@ -13,13 +13,13 @@ Planning this sprint with my team. Finishing the last details of the backlog, wr
 
 ## Juan Carlos Citelly Guzmán
 ### What work did you complete last week?
-
+The previous week, I reviewed with my classmates the requirements observed by the teacher, and I also consulted about bootsrap and django tools for when the requirements for the new sprint are divided.
 
 ### Are you facing any problem or issues?
-
+We didn't have any problems.
 
 ### What have you planned for this week?
-
+I plan to meet with my team to divide the requirements of this new sprint and start making the ones in charge for me. We also plan to advance the models mentioned in class or study them so that it is easier for us to prepare them at the time of development.
 
 ## Santiago Manco Maya
 ### What work did you complete last week?
