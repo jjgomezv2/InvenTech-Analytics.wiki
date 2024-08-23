@@ -23,10 +23,10 @@ I plan to meet with my team to divide the requirements of this new sprint and st
 
 ## Santiago Manco Maya
 ### What work did you complete last week?
-Last week, I prepared the demo of my requirements and the Elevator Pitch for the first review of the project. Also, with my team, we made the first retrospective after the review. 
+Last week, I prepared the demo of my requirements and the Elevator Pitch for the first review of the project. Also, with my team, we made the first retrospective after the review, considering every comment given.
 
 ### Are you facing any problem or issues?
 Currently, I'm not facing any problem.
 
 ### What have you planned for this week?
-I have planned to meet with my team for planning the way we are going to work this time for the new sprint. Also, as a team we will work on the backlog, organizing it and assigning each requirement of this sprint to a team member.
+I have planned to meet with my team for planning the way we are going to work this time for the new sprint. Also, I will work on the backlog with my team, organizing it and assigning each requirement of this sprint to a team member.
