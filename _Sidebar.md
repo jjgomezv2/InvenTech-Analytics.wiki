@@ -6,6 +6,8 @@
 * [Requirements with Template](https://github.com/jjgomezv2/InvenTech-Analytics/wiki/Requirements-with-Template)
 * [High Level Model](https://github.com/jjgomezv2/InvenTech-Analytics/wiki/High-Level-Model)
 * [Data Model](https://github.com/jjgomezv2/InvenTech-Analytics/wiki/Data-Model)
+* [Component Model](https://github.com/jjgomezv2/InvenTech-Analytics/wiki/Component-Model)
+* [Deployment Model](https://github.com/jjgomezv2/InvenTech-Analytics/wiki/Deployment-Model)
 
 **Deliverables**
 * [Deliverable 1](https://github.com/jjgomezv2/InvenTech-Analytics/wiki/Deliverable-1)
