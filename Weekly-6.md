@@ -13,13 +13,13 @@ This week I have planned to begin the development of my requierements for this s
 
 ## Juan Carlos Citelly Guzmán
 ### What work did you complete last week?
-
+The previous week, I met with my team to divide and place in the Backlog my corresponding requirements to continue with the development. We also had a consultation with the teacher for the incorporation of artificial intelligence to our project.
 
 ### Are you facing any problem or issues?
-
+The teacher helped us with recommendations about artificial intelligence, so we no longer have any difficulties.
 
 ### What have you planned for this week?
-
+I plan to finalize the proposed models with my work team, and start developing my requirements.
 
 ## Santiago Manco Maya
 ### What work did you complete last week?
