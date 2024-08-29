@@ -1,2 +1,3 @@
 # Data Model
-![DataModel](https://github.com/user-attachments/assets/75812c6b-6701-4e62-8ae6-87a1354de2b2)
+![DataModel](https://github.com/user-attachments/assets/314022d7-d3f8-4391-b73f-e7b4c3ba397a)
+
