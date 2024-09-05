@@ -1,2 +1,2 @@
 # Deployment model
-![WhatsApp Image 2024-08-29 at 11 55 44](https://github.com/user-attachments/assets/a820a79d-a724-47ad-b392-feeb2572683c)
+![WhatsApp Image 2024-09-05 at 10 18 31](https://github.com/user-attachments/assets/84c152ae-8f1d-49c7-be5f-e841120d3f33)
