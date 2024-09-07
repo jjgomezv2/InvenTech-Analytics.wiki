@@ -12,5 +12,6 @@
 ## 2. Mockups
 
 ## 3. Repository
+https://github.com/jjgomezv2/InvenTech-Analytics
 
 ## 4. Video
