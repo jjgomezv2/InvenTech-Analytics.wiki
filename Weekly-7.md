@@ -22,10 +22,10 @@ For this week I plan to develop the product takeout option complemented by compa
 
 ## Santiago Manco Maya
 ### What work did you complete last week?
-Last week, I worked on the planning of the project with my team, adding the requirements on the backlog and dividing them. Also, I met with my team to discuss what tool should we use for the AI requirements based on the help that the professor gave us.
+Last week with my team, we finished the deployment, components and data models. Also, the development of my requirement progressed and it is almost finished. 
 
 ### Are you facing any problem or issues?
-I didn't face any problem or issue this week. I used to have some doubts on how to use AI on our project, but that changed thanks to the professor's help.
+I didn't face any problem or issue this week.
 
 ### What have you planned for this week?
-I plan to continue working on the models that are not finished, do some research on how to use OpenAI in our project and do the development of my requirement.
+I plan to continue working on the development and finish my requirement, also I want to help my team with the rest.
