@@ -10,6 +10,8 @@
 ![image](https://github.com/user-attachments/assets/b7ea5789-96c1-4aae-b1fe-02e96aebbc06)
 
 ## 2. Mockups
+![image](https://github.com/user-attachments/assets/f604d987-d5c6-480c-8759-79107ffec1b1)
+
 
 ## 3. Repository
 https://github.com/jjgomezv2/InvenTech-Analytics
