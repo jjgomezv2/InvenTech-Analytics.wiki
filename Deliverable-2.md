@@ -1,7 +1,7 @@
 # Deliverable 2
 ## 1. Architecture & Data
 ### 1.1. Deployment Diagram
-![image](https://github.com/user-attachments/assets/9a16358d-f05f-46b2-88d4-0d1b4c12b145)
+![image](https://github.com/user-attachments/assets/cba72975-815b-4d50-8f5b-031939b94382)
 
 ### 1.2. Component Diagram
 ![image](https://github.com/user-attachments/assets/b9802920-0a81-41eb-b6da-213962a2e2eb)
