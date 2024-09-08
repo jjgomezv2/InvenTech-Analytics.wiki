@@ -2,13 +2,13 @@
 
 ## Juan José Gómez Vélez
 ### What work did you complete last week?
-I continued the second sprint's planning with my team (Backlog and requierements). Also, we met with the professor to receive help and some guides to develop our requierements that involve AI.
+We finished the diagrams of the project's architecture and finished the AI generation of handling suggestions.
 
 ### Are you facing any problem or issues?
-Right now I'm not having any difficulties, because with the professor's help given about the AI aspect we should be able to explore and develop it.
+Right now I'm not having any difficulties.
 
 ### What have you planned for this week?
-This week I have planned to begin the development of my requierements for this second sprint and finishing the models with my team.
+This week I have planned to develop the entry of products and units into the system; and the price suggestions based on the handling suggestions that are already developed with AI.
 
 ## Juan Carlos Citelly Guzmán
 ### What work did you complete last week?
