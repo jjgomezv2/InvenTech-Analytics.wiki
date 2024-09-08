@@ -11,6 +11,7 @@
 
 ## 2. Mockups
 ![image](https://github.com/user-attachments/assets/f604d987-d5c6-480c-8759-79107ffec1b1)
+![image](https://github.com/user-attachments/assets/cd88b537-562f-4668-aed5-3413b288549d)
 
 
 ## 3. Repository
