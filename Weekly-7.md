@@ -12,13 +12,13 @@ This week I have planned to develop the entry of products and units into the sys
 
 ## Juan Carlos Citelly Guzmán
 ### What work did you complete last week?
-The previous week, I met with my team to divide and place in the Backlog my corresponding requirements to continue with the development. We also had a consultation with the teacher for the incorporation of artificial intelligence to our project.
+We finished the three corresponding graphics that allow us to better visualize the architecture of the code and we advance on some requirements individually, in my case, the takeout of products.
 
 ### Are you facing any problem or issues?
-The teacher helped us with recommendations about artificial intelligence, so we no longer have any difficulties.
+I had some difficulties refactoring the code because of the component diagram, however, we were able to think it through and fixed it.
 
 ### What have you planned for this week?
-I plan to finalize the proposed models with my work team, and start developing my requirements.
+For this week I plan to develop the product takeout option complemented by comparison by dates and help with the requirements of my colleagues.
 
 ## Santiago Manco Maya
 ### What work did you complete last week?
