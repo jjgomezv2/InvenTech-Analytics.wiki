@@ -23,3 +23,4 @@
 https://github.com/jjgomezv2/InvenTech-Analytics
 
 ## 4. Video
+https://youtu.be/rsP_3eoD0Es
