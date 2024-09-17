@@ -25,3 +25,4 @@
 
 **Retrospectives**
 * [Retrospective 1](https://github.com/jjgomezv2/InvenTech-Analytics/wiki/Retrospective-1)
+* [Retrospective 2](https://github.com/jjgomezv2/InvenTech-Analytics/wiki/Retrospective-2)
