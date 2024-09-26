@@ -8,7 +8,7 @@
 * [Data Model](https://github.com/jjgomezv2/InvenTech-Analytics/wiki/Data-Model)
 * [Component Model](https://github.com/jjgomezv2/InvenTech-Analytics/wiki/Component-Model)
 * [Deployment Model](https://github.com/jjgomezv2/InvenTech-Analytics/wiki/Deployment-Model)
-* [Product's Logo](https://github.com/jjgomezv2/InvenTech-Analytics/wiki/Product's-logo)
+* [Product's identity](https://github.com/jjgomezv2/InvenTech-Analytics/wiki/Product's-identity)
 
 **Deliverables**
 * [Deliverable 1](https://github.com/jjgomezv2/InvenTech-Analytics/wiki/Deliverable-1)
