@@ -12,13 +12,13 @@ Start developing my assigned requierements and start including our product's ide
 
 ## Juan Carlos Citelly Guzmán
 ### What work did you complete last week?
-
+In class we generated a logo, slogan and a color palette for our product.
 
 ### Are you facing any problem or issues?
-
+So far I haven't had any problems.
 
 ### What have you planned for this week?
-
+I plan to start developing my requirements, as well as adjusting my previous ones to the new image of the application.
 
 ## Santiago Manco Maya
 ### What work did you complete last week?
