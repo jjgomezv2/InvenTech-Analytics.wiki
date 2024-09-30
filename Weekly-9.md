@@ -12,13 +12,13 @@
 
 ## Santiago Manco Maya
 ### What work did you complete last week?
-
+As a team, we prepared for the second sprint review to successfully present our requirements. I finished and tested everything of my requirements before the presentation. I also helped my teammate Juan Carlos to prepare his pitch.
 
 ### Are you facing any problem or issues?
-
+I'm not having any problem.
 
 ### What have you planned for this week?
-
+I have planned to start planning the third sprint with my team, including the repartition of requirements.
 
 ## Juan José Gómez Vélez
 ### What work did you complete last week?
