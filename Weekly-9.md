@@ -2,13 +2,13 @@
 
 ## Juan Carlos Citelly Guzmán
 ### What work did you complete last week?
-
+We prepared the review of the second sprint, and I checked and organized each requirement that corresponded to me in the code. I also met with my team to do the retrospective.
 
 ### Are you facing any problem or issues?
-
+I'm not having any problems.
 
 ### What have you planned for this week?
-
+Correct the errors mentioned by the teacher, and start planning our third sprint.
 
 ## Santiago Manco Maya
 ### What work did you complete last week?
