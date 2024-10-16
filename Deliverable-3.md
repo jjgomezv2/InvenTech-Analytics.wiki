@@ -2,6 +2,7 @@
 ## 1. Architecture & Data
 ### 1.1. Deployment Diagram
 
+![Deployment Diagram_ Inventech Analytics_Actualizado](https://github.com/user-attachments/assets/85b7c29e-f735-4fdf-b093-b3c23254b2bd)
 
 
 We made some changes in this diagram, so it matches with the updated component diagram and data model.
