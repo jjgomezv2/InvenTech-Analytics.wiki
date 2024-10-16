@@ -15,6 +15,9 @@ We changed our design tool for making this updated diagram. We made some changes
 
 ### 1.3. Data Model
 
+![image](https://github.com/user-attachments/assets/a3446e5d-2412-4df7-8748-1ceb16d216c0)
+
+We updated the attributes in the different tables on our data models, so they include new attributes we needed in our development. Note: In the code we have used the User provided by Django, adding some attributes to it in our UserProfile model, that's why we have a foreign key in the code of UserProfile with the User of Django; we didn't add it to the model because it's internal from Django (just included the attributes we are sure of: username and password).
 
 **Data dictionary:**
 
