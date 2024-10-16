@@ -7,6 +7,9 @@
 ### 1.3. Data Model
 
 # 2. Corporate Image
+
+**NOTE: The logo was vectorized so its quality could improve; that's why it appear with a black background, but in the product it appears with the official background color (#0F2030)**
+
 ## Logo
 **Full logo:**
 
