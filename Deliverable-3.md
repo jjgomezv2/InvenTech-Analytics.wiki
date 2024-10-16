@@ -48,7 +48,22 @@ According to this, we have selected two main complementary colors for our produc
 
 ## Product's interfaces
 
+Landing Page
+![image](https://github.com/user-attachments/assets/2d2e42af-7530-4f1d-baf4-ac32cdfd38a8)
 
+LogIn
+![image](https://github.com/user-attachments/assets/24eca98d-dd5c-4647-8020-d69a4cccdf4e)
+
+Home
+![image](https://github.com/user-attachments/assets/4e5927a2-24d8-414f-a967-806355deea0b)
+
+![image](https://github.com/user-attachments/assets/9a1f1d18-9aac-4e49-9c6b-506c13785511)
+
+SignUp
+![image](https://github.com/user-attachments/assets/9730889c-50ee-4658-85bb-d6be89ed685c)
+
+Shipment Register (Forms Interfaces Example)
+![image](https://github.com/user-attachments/assets/95447ffb-5b53-41e1-a570-030ac4fe3d0f)
 
 ## 3. Repository
 
