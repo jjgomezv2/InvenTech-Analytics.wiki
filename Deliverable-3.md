@@ -21,6 +21,70 @@ We updated the attributes in the different tables on our data models, so they in
 
 **Data dictionary:**
 
+1. Company
+* idCompany: Unique identifier for the company.
+* company_name: Name of the company.
+* company_address: Physical address of the company.
+* company_phone: Contact phone number of the company.
+
+2. UserProfile
+* idUser: Unique identifier for the user.
+* user_name: User's first name.
+* user_lastname: User's last name.
+* user_email: User's email address.
+* user_phone: User's contact phone number.
+* user_role: Role of the user in the system (e.g., admin, employee).
+* user_username: Username for the user.
+* user_password: User's password for authentication.
+* Company_idCompany: Foreign key linking to the "Company" table, indicating which company the user belongs to.
+
+3. Product
+* product_id: Unique identifier for the product.
+* product_name: Name of the product.
+* product_category: Category the product belongs to.
+* product_price: Price of the product.
+* product_stock: Quantity of product available in inventory.
+* product_description: Description of the product.
+* product_image: Image of the product.
+* product_assigned_suggestions: Suggestions or feedback associated with the product.
+* product_sales: Number of sales for the product.
+* product_expiration_count: Number of units of the product that have expired.
+* Supplier_idSupplier: Foreign key linking to the "Supplier" table, indicating the supplier of the product.
+* Company_idCompany: Foreign key linking to the "Company" table, indicating the company to which the product belongs.
+
+4. Supplier
+* idSupplier: Unique identifier for the supplier.
+* supplier_name: Name of the supplier.
+* supplier_phone: Contact phone number of the supplier.
+
+5. ProductUnit
+* idProductUnit: Unique identifier for the product unit.
+* expirationdate: Expiration date of the product unit.
+* location: Location of the product unit.
+* qualitystate: Quality status of the product unit.
+* Product_product_id: Foreign key linking to the "Product" table, indicating which product this unit belongs to.
+
+6. Shipment
+* idShipment: Unique identifier for the shipment.
+* shipment_date: Date of the shipment.
+* shipment_address: Address where the shipment will be delivered.
+* shipment_customer_name: Name of the customer receiving the shipment.
+* shipment_customer_lastname: Last name of the customer receiving the shipment.
+* shipment_customer_phone: Contact phone number of the customer.
+* shipment_customer_id: Unique identifier for the customer.
+* shipment_units_quantity: Number of units included in the shipment.
+* ShippingCompany_idShippingCompany: Foreign key linking to the "ShippingCompany" table, indicating the shipping company handling the shipment.
+
+7. ProductUnits_per_shipment
+* Shipment_idShipment: Foreign key linking to the "Shipment" table, indicating which shipment this product unit is part of.
+* ProductUnit_idProductUnit: Foreign key linking to the "ProductUnit" table, indicating which product unit is associated with the shipment.
+
+8. ShippingCompany
+* idShippingCompany: Unique identifier for the shipping company.
+* shipComp_name: Name of the shipping company.
+* shipComp_phone: Contact phone number of the shipping company.
+* shipComp_website: Website of the shipping company.
+
 # 2. Corporate Image
 
 **NOTE: The logo was vectorized so its quality could improve; that's why it appears with a black background, but in the product it appears with the official background color (#0F2030)**
