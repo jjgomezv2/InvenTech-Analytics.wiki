@@ -10,7 +10,7 @@
 ## Logo
 **Full logo:**
 
-![inventech-logo](https://github.com/user-attachments/assets/62c934e9-26af-4cdc-a6cc-02d091c12b26)
+![inventech-logo](https://github.com/user-attachments/assets/4385e7ae-b6dd-4d85-98fb-9243c0f9f0df)
 
 **Logotype:**
 
