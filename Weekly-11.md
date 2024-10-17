@@ -3,9 +3,15 @@
 ## Juan José Gómez Vélez
 ### What work did you complete last week?
 
+I worked on my signup requirement for this sprint and we conclude the selection of our product's identity elements by chosing our slogan and colors from the options we had.
+
 ### Are you facing any problem or issues?
 
+We need to improve the quality of our logo so it's not pixelated.
+
 ### What have you planned for this week?
+
+Conclude my requierement, develop and study the pitch for the review and apply desing into our project.
 
 ## Juan Carlos Citelly Guzmán
 ### What work did you complete last week?
