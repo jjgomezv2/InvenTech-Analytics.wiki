@@ -134,3 +134,9 @@ Shipment Register (Forms Interfaces Example)
 In the code section of this repository, you can find the source code of the application, detailed commits made during development and a readme with instructions for using the application.
 
 ## 4. Video
+
+Link of the video: [https://youtu.be/4ZVvI1d6hQE](https://youtu.be/4ZVvI1d6hQE)
+
+**Evidence of user testing:**
+
+[https://drive.google.com/drive/folders/1dtvu_rqDzOG7PEEPQf3HxikM8iANlxor?usp=sharing](https://drive.google.com/drive/folders/1dtvu_rqDzOG7PEEPQf3HxikM8iANlxor?usp=sharing)
