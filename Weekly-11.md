@@ -29,6 +29,12 @@ We plan to fix the diagrams from previous releases and start making deliverable 
 ## Santiago Manco Maya
 ### What work did you complete last week?
 
+Last week, I finished my requirements and helped with the development of the product's identity design elements in the web application, implementing colors and logo.
+
 ### Are you facing any problem or issues?
 
+I don't have problems right now.
+
 ### What have you planned for this week?
+
+We plan to work on the deliverable 3, correct the diagrams and implement the design details left to be added.
