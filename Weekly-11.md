@@ -29,7 +29,7 @@ We plan to fix the diagrams from previous releases and start making deliverable 
 ## Santiago Manco Maya
 ### What work did you complete last week?
 
-Last week, I finished my requirements and helped with the development of the product's identity design elements in the web application, implementing colors and logo.
+Last week, I finished my requirements and helped with the last details of the product's identity elements (the colors, slogan and logo).
 
 ### Are you facing any problem or issues?
 
