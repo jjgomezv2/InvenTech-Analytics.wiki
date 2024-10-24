@@ -8,3 +8,4 @@ Improve user experience and interfaces, and start testing the succesful deployme
 
 # What should we stop doing (process problems and bottlenecks)?
 
+Right now we are not facing any bottleneck that doesn't allow us to continue the development of our project.
