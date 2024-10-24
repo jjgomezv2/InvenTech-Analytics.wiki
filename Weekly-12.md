@@ -16,7 +16,7 @@ Succesfully perform the pitch and review for this third sprint. Have the retrosp
 ## Juan Carlos Citelly Guzmán
 ### What work did you complete last week?
 
-We decided on a final version based on the logo and colors we had generated the previous week, I finished my requirements set out in the Backlog, and we put the design on the page.
+I finished my requirements and met with my colleagues to present deliverable 3.
 
 ### Are you facing any problem or issues?
 
@@ -24,7 +24,7 @@ I have not had any problems.
 
 ### What have you planned for this week?
 
-We plan to fix the diagrams from previous releases and start making deliverable 3, as well as fix the last details for the Sprint 3 release. 
+We plan to do the retrospective corresponding to delivery 3 and plan the distribution of requirements.
 
 ## Santiago Manco Maya
 ### What work did you complete last week?
