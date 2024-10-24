@@ -37,4 +37,4 @@ I don't have problems right now.
 
 ### What have you planned for this week?
 
-We plan to prepare for the review, send the third deliverable and do the retrospective.
+We plan to prepare for the review, send the third deliverable and do the retrospective. Also, we want to start planning the last sprint.
