@@ -4,8 +4,7 @@ We should continue managing our time and communicating as we have been doing, in
 
 # What should we start doing (process improvements)?
 
-Think more about the project's design and user experience in our application, to include it in the development.
+Improve user experience and interfaces, and start testing the succesful deployment of our application.
 
 # What should we stop doing (process problems and bottlenecks)?
 
-We have to be more careful with the versions management of the project with GitHub. Start looking for ways to optimize the code.
