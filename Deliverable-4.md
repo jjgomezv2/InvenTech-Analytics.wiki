@@ -21,3 +21,11 @@
 | R1S4    | The system could generate a QR Code that contains the information of the product.   | No   |
 | R2S4    | The system could provide the user with the ability to register the information of the suppliers of a company.   | No   |
 | R3S4    | If the user is going to dispatch a product, then the system could be able to redirect towards the web page of a chosen shipping company for the user to finish the dispatch manually.   | No   |
+
+## 3. System design
+### 3.1 Deployment View
+![Deployment Diagram_ Inventech Analytics_Actualizado](https://github.com/user-attachments/assets/85b7c29e-f735-4fdf-b093-b3c23254b2bd)
+### 3.2 Implementation View
+![image](https://github.com/user-attachments/assets/444a31d4-9667-4673-b11e-492d6e3e3c76)
+### 3.3 Data Model
+![image](https://github.com/user-attachments/assets/a3446e5d-2412-4df7-8748-1ceb16d216c0)
