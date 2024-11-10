@@ -22,6 +22,9 @@
 | R2S4    | The system could provide the user with the ability to register the information of the suppliers of a company.   | No   |
 | R3S4    | If the user is going to dispatch a product, then the system could be able to redirect towards the web page of a chosen shipping company for the user to finish the dispatch manually.   | No   |
 
+## 2. Infographic
+![Inventech Info](https://github.com/user-attachments/assets/3977b14e-34d0-4b36-87f6-4d54ca6d614e)
+
 ## 3. System design
 ### 3.1 Deployment View
 **Changes:** We have deleted a library that was not being used and the Suppliers table based on the data model changes.
