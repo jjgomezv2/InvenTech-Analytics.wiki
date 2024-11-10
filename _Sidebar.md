@@ -14,6 +14,7 @@
 * [Deliverable 1](https://github.com/jjgomezv2/InvenTech-Analytics/wiki/Deliverable-1)
 * [Deliverable 2](https://github.com/jjgomezv2/InvenTech-Analytics/wiki/Deliverable-2)
 * [Deliverable 3](https://github.com/jjgomezv2/InvenTech-Analytics/wiki/Deliverable-3)
+* [Deliverable 4](https://github.com/jjgomezv2/InvenTech-Analytics/wiki/Deliverable-4)
 
 **Weeklys**
 
