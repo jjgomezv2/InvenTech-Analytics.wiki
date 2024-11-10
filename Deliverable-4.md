@@ -50,4 +50,12 @@
 | In the units' section of a product, put an identifier that is easier to read and identify.      | Put the accordion title of each unit with the product name and the Django ID or a short numeric value.       | Yes    |
 | Add an option to go to the previous page within the application.      | Implement buttons with the help of Bootstrap that redirect the user to the previous page.       | Yes    |
 
+## 5. Future work
 
+Some functionalities that could be implemented in the future are:
+
+* Automatic removal of expired products.
+* Include more information to perform analytics based on these and give value to the business.
+* Include customization options for companies such as advanced filter options, personalized visualization, among others.
+* Include environmental and financial impact reports according to operations.
+* Include the option of using IoT to control storage variables such as humidity, temperature, among others.
