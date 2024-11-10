@@ -28,4 +28,6 @@
 ### 3.2 Implementation View
 ![image](https://github.com/user-attachments/assets/444a31d4-9667-4673-b11e-492d6e3e3c76)
 ### 3.3 Data Model
-![image](https://github.com/user-attachments/assets/a3446e5d-2412-4df7-8748-1ceb16d216c0)
+**Changes:** We have deleted the Suppliers table from the data model, as it is no longer used in the implementation.
+![image](https://github.com/user-attachments/assets/9df81418-b16e-4f60-9edb-95c0fa73f6fa)
+
