@@ -24,6 +24,8 @@
 
 ## 3. System design
 ### 3.1 Deployment View
+**Changes:** We have deleted a library that was not being used and the Suppliers table based on the data model changes.
+
 ![image](https://github.com/user-attachments/assets/2c01992d-be31-43fd-85bd-a7c932b8df06)
 ### 3.2 Implementation View
 ![image](https://github.com/user-attachments/assets/444a31d4-9667-4673-b11e-492d6e3e3c76)
