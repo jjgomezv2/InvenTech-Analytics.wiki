@@ -37,3 +37,17 @@
 
 ![image](https://github.com/user-attachments/assets/9df81418-b16e-4f60-9edb-95c0fa73f6fa)
 
+## 4. Usability analysis
+
+| Comment / Observation  | Possible improvement action  | Improvement implementation (Yes / No)  |
+|-----------|-----------|-----------|
+| Error when, without logging in, you try to use the navigation bar.    | Remove the navigation bar on the login page.     | Yes    |
+| The program allows you to ship expired products.     | Correct this by searching for products that are not expired and thus dispatch one of these.     | Yes    |
+| Improve the hierarchy of titles within the application     | Correct this by changing the size of some titles so that they are more eye-catching than others.     | Yes    |
+| A footer could be added with relevant information.     | Implement a footer with corporate information and copyright.      | Yes    |
+| Improve the design of the forms.      | Implement libraries or styles to homogenize and improve the design of the forms.       | Yes    |
+| Put help on the forms to know how to fill them out correctly and easily.      | Implement placeholders, indications of required fields, calendars for date entries.       | Yes    |
+| In the units' section of a product, put an identifier that is easier to read and identify.      | Put the accordion title of each unit with the product name and the Django ID or a short numeric value.       | Yes    |
+| Add an option to go to the previous page within the application.      | Implement buttons with the help of Bootstrap that redirect the user to the previous page.       | Yes    |
+
+
