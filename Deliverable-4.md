@@ -1,7 +1,7 @@
 # Deliverable 4: PMV + Documentation
 ## 1. Project requirements
 
-| Requirement ID | Requirement | Developed (yes/no) |
+| Requirement ID | Requirement | Developed (Yes/No) |
 |-----------|-----------|-----------|
 | R1S1    | The system shall provide the user with the ability to consult the location of a product in the warehouse.   | No   |
 | R2S1    | The system shall display the available amount of the products updating it each time units of that product enter and leave the warehouse.   | Yes   |
