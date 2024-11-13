@@ -30,6 +30,7 @@
 * [Weekly 10](https://github.com/jjgomezv2/InvenTech-Analytics/wiki/Weekly-10)
 * [Weekly 11](https://github.com/jjgomezv2/InvenTech-Analytics/wiki/Weekly-11)
 * [Weekly 12](https://github.com/jjgomezv2/InvenTech-Analytics/wiki/Weekly-12)
+* [Weekly 13](https://github.com/jjgomezv2/InvenTech-Analytics/wiki/Weekly-13)
 
 **Retrospectives**
 * [Retrospective 1](https://github.com/jjgomezv2/InvenTech-Analytics/wiki/Retrospective-1)
