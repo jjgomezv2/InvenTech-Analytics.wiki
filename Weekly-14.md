@@ -3,7 +3,7 @@
 ## Juan José Gómez Vélez
 ### What work did you complete last week?
 
-I finished preparing the pitch for our third review, along with my assigned requirement and the app's design improvement.
+We had a meeting with the proffesor to evaluate the viability of the last requierements development. We conclude that the best decission for the problematic the project intends to solve was to dedicate this final sprint in improving user experience and last details of previous functionalities.
 
 ### Are you facing any problem or issues?
 
@@ -11,7 +11,7 @@ Right now I'm not facing any problem.
 
 ### What have you planned for this week?
 
-Succesfully perform the pitch and review for this third sprint. Have the retrospective meeting with my team and start planning with them our next sprint.
+Identify with my team the aspects of the project to improve so we can fix and develop them in this last Sprint.
 
 ## Juan Carlos Citelly Guzmán
 ### What work did you complete last week?
