@@ -16,7 +16,7 @@ Succesfully improve the aspects we identified from our point of view as team and
 ## Juan Carlos Citelly Guzmán
 ### What work did you complete last week?
 
-I finished my requirements and met with my colleagues to present deliverable 3.
+We continue to improve the functionality of the application with my team, in addition to designing a better interface for the user.
 
 ### Are you facing any problem or issues?
 
@@ -24,7 +24,7 @@ I have not had any problems.
 
 ### What have you planned for this week?
 
-We plan to do the retrospective corresponding to delivery 3 and plan the distribution of requirements.
+We plan to make deliverable 4 and continue fixing bugs and user interface.
 
 ## Santiago Manco Maya
 ### What work did you complete last week?
