@@ -37,4 +37,4 @@ I don't have problems right now.
 
 ### What have you planned for this week?
 
-We plan to start refining our requirements, correct posible errors and improve the user experience in Inventech.
+We plan to start refining our requirements, correct possible errors and improve the user experience in Inventech.
