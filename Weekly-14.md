@@ -16,7 +16,7 @@ Identify with my team the aspects of the project to improve so we can fix and de
 ## Juan Carlos Citelly Guzmán
 ### What work did you complete last week?
 
-I finished my requirements and met with my colleagues to present deliverable 3.
+We met with the professor to review the pending requirements, and decided to focus on improving the user experience and certain functionalities.
 
 ### Are you facing any problem or issues?
 
@@ -24,7 +24,7 @@ I have not had any problems.
 
 ### What have you planned for this week?
 
-We plan to do the retrospective corresponding to delivery 3 and plan the distribution of requirements.
+We plan to continue refining the project's code.
 
 ## Santiago Manco Maya
 ### What work did you complete last week?
