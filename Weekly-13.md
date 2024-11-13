@@ -16,7 +16,7 @@ Start planning our last sprint and identify improvement aspects for our project'
 ## Juan Carlos Citelly Guzmán
 ### What work did you complete last week?
 
-I finished my requirements and met with my colleagues to present deliverable 3.
+We made the sprint review, and checked observations made by teacher, also we started planning the last sprint.
 
 ### Are you facing any problem or issues?
 
@@ -24,7 +24,7 @@ I have not had any problems.
 
 ### What have you planned for this week?
 
-We plan to do the retrospective corresponding to delivery 3 and plan the distribution of requirements.
+We are going to deliver the last requierements with teacher and if its necesssary to complete them or solve issues of last requierements.
 
 ## Santiago Manco Maya
 ### What work did you complete last week?
