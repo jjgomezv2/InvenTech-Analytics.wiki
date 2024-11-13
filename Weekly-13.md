@@ -29,7 +29,7 @@ We plan to do the retrospective corresponding to delivery 3 and plan the distrib
 ## Santiago Manco Maya
 ### What work did you complete last week?
 
-Last week, I completed and tested my requirements and helped including design elements in the application.
+Last week, we delivered the review and started planning the last sprint. We also checked the last three requirements and concluded that maybe they were not adding value to our application.
 
 ### Are you facing any problem or issues?
 
@@ -37,4 +37,4 @@ I don't have problems right now.
 
 ### What have you planned for this week?
 
-We plan to prepare for the review, send the third deliverable and do the retrospective. Also, we want to start planning the last sprint.
+We plan to meet this week with the professor to discuss if we can focus on the requirements that we already have to refine them. Also, we want to start developing the last details of Inventech Analytics.
