@@ -3,7 +3,7 @@
 ## Juan José Gómez Vélez
 ### What work did you complete last week?
 
-I finished preparing the pitch for our third review, along with my assigned requirement and the app's design improvement.
+We made a list of the aspects we want and need to improve in our project. We started working on some of them. We performed some usability tests with our managers and other people as users.
 
 ### Are you facing any problem or issues?
 
@@ -11,7 +11,7 @@ Right now I'm not facing any problem.
 
 ### What have you planned for this week?
 
-Succesfully perform the pitch and review for this third sprint. Have the retrospective meeting with my team and start planning with them our next sprint.
+Succesfully improve the aspects we identified from our point of view as team and from the people that helped us in our usability analysis. Deploy our application. Develop the deliverable 4.
 
 ## Juan Carlos Citelly Guzmán
 ### What work did you complete last week?
