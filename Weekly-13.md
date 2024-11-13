@@ -3,7 +3,7 @@
 ## Juan José Gómez Vélez
 ### What work did you complete last week?
 
-I finished preparing the pitch for our third review, along with my assigned requirement and the app's design improvement.
+We developed the review where we showed our project's progress and I presented the third pitch. Also we had our retrospective meeting.
 
 ### Are you facing any problem or issues?
 
@@ -11,7 +11,7 @@ Right now I'm not facing any problem.
 
 ### What have you planned for this week?
 
-Succesfully perform the pitch and review for this third sprint. Have the retrospective meeting with my team and start planning with them our next sprint.
+Start planning our last sprint and identify improvement aspects for our project's final delivery.
 
 ## Juan Carlos Citelly Guzmán
 ### What work did you complete last week?
