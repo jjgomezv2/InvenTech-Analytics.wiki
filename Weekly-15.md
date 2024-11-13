@@ -29,7 +29,7 @@ We plan to do the retrospective corresponding to delivery 3 and plan the distrib
 ## Santiago Manco Maya
 ### What work did you complete last week?
 
-Last week, we met with the professor to explain our concerns about the last requirements and agreed to focus on the already developed requirements.
+Last week, we started discussing the user experience elements and improvements that we wanted to include in Inventech. We also started the development of those elements. 
 
 ### Are you facing any problem or issues?
 
@@ -37,4 +37,4 @@ I don't have problems right now.
 
 ### What have you planned for this week?
 
-We plan to start refining our requirements, correct posible errors and improve the user experience in Inventech.
+We plan to continue the development and deliver the last deliverable of Inventech Analytics.
