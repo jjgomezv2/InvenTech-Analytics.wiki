@@ -59,3 +59,7 @@ Some functionalities that could be implemented in the future are:
 * Include customization options for companies such as advanced filter options, personalized visualization, among others.
 * Include environmental and financial impact reports according to operations.
 * Include the option of using IoT to control storage variables such as humidity, temperature, among others.
+
+## 6. Video
+
+[https://youtu.be/aHUwnvIPuMc](https://youtu.be/aHUwnvIPuMc)
