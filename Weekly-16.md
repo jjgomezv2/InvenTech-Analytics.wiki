@@ -29,7 +29,7 @@ We plan to make deliverable 4 and continue fixing bugs and user interface.
 ## Santiago Manco Maya
 ### What work did you complete last week?
 
-Last week, we started discussing the user experience elements and improvements that we wanted to include in Inventech. We also started the development of those elements. 
+Last week, we delivered the last deliverable of Inventech Analytics and finished the development. Also, we prepared for the review, deployed Inventech and tested it.
 
 ### Are you facing any problem or issues?
 
@@ -37,4 +37,4 @@ I don't have problems right now.
 
 ### What have you planned for this week?
 
-We plan to continue the development and deliver the last deliverable of Inventech Analytics.
+We plan to present the review and do the retrospective of the last sprint.
