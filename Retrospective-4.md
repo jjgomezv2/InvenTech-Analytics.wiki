@@ -1,11 +1,11 @@
 # What should we continue doing (best practices)?
 
-We should continue managing our time and communicating as we have been doing, in order to have an organized, planned and successful sprint, were we can develop all of our pproject's requieremnts assigned, homeworks and deliveries.
+We should use on future projects all the technical processes and knowledge that we used and learned while working on Inventech Analytics and continue working in team as we did on this project, delivering in time our homeworks, weeklys and other deliverables.
 
 # What should we start doing (process improvements)?
 
-Improve user experience and interfaces, and start testing the succesful deployment of our application.
+We should start learning about new programming languages, frameworks, databases, AI tools, good practices and other technologies that can help us in future projects.
 
 # What should we stop doing (process problems and bottlenecks)?
 
-Right now we are not facing any bottleneck that doesn't allow us to continue the development of our project.
+We should stop deploying applications without doing a test of all the functionalities after doing it.
